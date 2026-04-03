@@ -1,0 +1,93 @@
+/* Navbar Fade-In Animation */
+.navbar {
+    animation: slideIn 1s ease-out;
+}
+
+/* Main Section Title Animation */
+.main h1 {
+    animation: slideInFromLeft 1s ease-out;
+}
+
+/* Keyframe Animation for Main Title */
+@keyframes slideInFromLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.main p {
+    animation: fadeInText 1s ease-out 0.5s; /* Delay for subtitle */
+}
+
+/* Keyframe Animation for Text */
+@keyframes fadeInText {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* About Section Fade-In Animation */
+.about p {
+    animation: fadeIn 1s ease-out;
+}
+
+/* Keyframe Animation for About Section */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Features Section Hover Animation */
+.feature {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature:hover {
+    transform: scale(1.05); /* Slightly increase the size */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2); /* Add shadow */
+}
+
+/* Button Hover Animation */
+.book-now {
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.book-now:hover {
+    transform: scale(1.1); /* Button grows slightly */
+    background-color: #c41411;
+}
+
+/* Footer Fade-In Animation */
+.footer {
+    animation: fadeInFooter 1s ease-out;
+}
+
+/* Image Fade-In Animation */
+img {
+    opacity: 0;
+    animation: fadeInImage 1s ease-out 0.5s forwards;
+}
+
+/* Keyframe Animation for Images */
+@keyframes fadeInImage {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}

@@ -1,0 +1,221 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+
+}
+.navbar{
+  /* height: 80px;
+  background: black;
+align-items: center;
+  display: flex;
+  justify-content: space-around; */
+  padding: 0px 50px 0px 100px; 
+
+  display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: black;
+    padding: 15px;
+    color: white;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    
+    
+
+}
+.navbar ul{
+  display: flex;
+  list-style: none;
+}
+.navbar ul li{
+  margin: 0 5px;
+}
+
+.navbar #click {
+  display: none;
+}
+
+.navbar ul li a{
+  color: #fff;
+  text-decoration: none;
+  font-family: 18px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  padding: 8px 10px;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+.navbar ul li a:hover,
+.navbar ul li a.active{
+  background:#c80a0a;
+}
+
+.navbar.menu-btn i{
+  color: #fff;
+  font-size: 22px;
+  cursor: pointer;
+  display: none;
+}
+
+.book-now {
+  background-color: #1328cb;
+  color: white;
+  text-decoration: none;
+  padding: 15px 30px;
+  font-size: 20px;
+  font-weight: bold;
+  border-radius: 5px;
+  transition: background-color 0.3s;
+}
+
+
+@media (max-width: 940px) {
+ .navbar ul{
+    position: fixed;
+    top: 80px;
+    left: -100%;
+    background: #111;
+    height: 100vh;
+    width: 100%;
+    display: block;
+    text-align: center;
+    transition: all 3s ease;
+    }
+    .navbar ul li {
+      margin: 40px 0;
+    }
+    .navbarul li a {
+      font-size: 20px;
+      display: block;
+    }
+    .navbar.menu-btn i{
+      display: block;
+    }
+    #click:checked ~ ul{
+      left: 0%;
+    }
+    #click:checked ~ .menu-btn i:before{
+      content: "\f00d";
+    }
+}
+
+
+/* General Reset */
+body, h1, h2, p {
+  margin: 0;
+  padding: 0;
+  font-family: 'Arial', sans-serif;
+  color: #333;
+  line-height: 1.5;
+}
+
+body {
+  background-image: url(bg.png);
+  margin: 0;
+ 
+}
+header {
+  /* Blue color for the header */
+ padding: 3rem 2rem;
+ text-align: center;
+ color: white;
+}
+
+header .header-container {
+
+ padding: 2rem;
+ border-radius: 10px;
+}
+.header-container h1{
+ color: whitesmoke;
+}
+.header-container p{
+ color: gainsboro;
+}
+
+header h1 {
+ font-size: 3rem;
+}
+
+header p {
+ font-size: 1.2rem;
+ margin-top: 0.5rem;
+}
+
+/* Main Section */
+main {
+ padding: 2rem;
+}
+
+.contact-us {
+ display: flex;
+ flex-wrap: wrap;
+ justify-content: center;
+ gap: 2rem;
+}
+
+.contact-info {
+ background: #1a1a1a;
+ padding: 2rem;
+ border-radius: 10px;
+ box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+ width: 100%;
+ max-width: 500px;
+}
+
+.contact-info h2 {
+ margin-bottom: 1rem;
+ color: white;
+ text-align: center;
+}
+
+.contact-info p {
+ margin-bottom: 0.5rem;
+ font-size: 1.1rem;
+ color: white;
+ text-align: center;
+}
+
+.google-form {
+ background: #1a1a1a;
+ padding: 2rem;
+ border-radius: 10px;
+ box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+ width: 100%;
+ max-width: 500px;
+}
+
+.google-form h2 {
+ margin-bottom: 1rem;
+ color: white;
+ text-align: center;
+}
+
+.google-form p {
+ font-size: 1.1rem;
+ margin-bottom: 1rem;
+ color: white;
+ text-align: center;
+}
+.footer {
+ background-color: black;
+ color: white;
+ text-align: center;
+ padding: 1px;
+ position: fixed;
+ bottom: 0;
+ left: 0;
+ width: 100%;
+ z-index: 1000;
+
+
+}
+.footer p{
+ color: white;
+}
+
